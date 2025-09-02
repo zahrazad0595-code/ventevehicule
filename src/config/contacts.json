@@ -1,0 +1,23 @@
+{
+  "vehicles": {
+    "phone": "+253 77 12 34 56",
+    "email": "vehicules@djibouti-auto.dj",
+    "whatsapp": "+253 77 18 36 96"
+  },
+  "parcelles": {
+    "phone": "+253 77 65 43 21",
+    "email": "parcelles@djibouti-auto.dj",
+    "whatsapp": "+253 77 65 43 21"
+  },
+  "rentals": {
+    "phone": "+253 77 98 76 54",
+    "email": "locations@djibouti-auto.dj",
+    "whatsapp": "+253 77 98 76 54"
+  },
+  "general": {
+    "phone": "+253 77 XX XX XX",
+    "email": "contact@djibouti-auto.dj",
+    "address": "Djibouti, République de Djibouti",
+    "hours": "Lun-Sam: 8h-18h"
+  }
+}
